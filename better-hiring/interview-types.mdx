@@ -1,0 +1,160 @@
+---
+title: "Interview formats that work"
+description: "Common interview formats used by companies on this list, with their tradeoffs"
+---
+
+The companies on this list don't share a single interview format — they share a philosophy: evaluate candidates on work that resembles the actual job. This page covers the most common formats they use, along with their trade-offs and tips for putting them into practice.
+
+<Note>
+Many companies combine two or three of these formats in sequence. For example: a take-home project, followed by a discussion of the solution, followed by a short pair-programming session. No single format captures everything; a thoughtful combination often gives the clearest signal.
+</Note>
+
+## Formats
+
+<AccordionGroup>
+  <Accordion title="Take-home project">
+    ### What it involves
+
+    You send the candidate a scoped exercise to complete on their own time. They submit their work, and the next interview stage is a discussion of what they built, the choices they made, and what they'd do differently.
+
+    The exercise should be realistic — modifying existing code if the role is primarily maintenance-focused, or building something small from scratch if the role involves new development.
+
+    ### Who it works well for
+
+    Take-homes give candidates the freedom to work in their own environment, at their own pace, without the anxiety of being observed in real time. They work particularly well for candidates who need flexibility due to caregiving responsibilities, time zones, or work schedules.
+
+    They also tend to produce higher-quality signal than live coding: you see how someone actually writes code when they have time to think, not just how they perform under observation.
+
+    ### Tips for implementation
+
+    <Tip>
+    Pay candidates for their time. Even a small honorarium signals respect and helps level the playing field for candidates who can't afford to work unpaid.
+    </Tip>
+
+    <Tip>
+    Specify a time limit — ideally under four hours — and mean it. Tell candidates explicitly that you want to see what they produce in that time, not a polished product that took all weekend.
+    </Tip>
+
+    - Make the exercise relevant to the actual job. Avoid abstract algorithmic puzzles.
+    - Provide enough context so the candidate understands what "done" looks like.
+    - Have the candidate walk you through their solution in the next stage rather than just submitting code silently.
+    - Give feedback regardless of outcome — candidates invest real time in take-homes.
+  </Accordion>
+
+  <Accordion title="Pair programming">
+    ### What it involves
+
+    The candidate works alongside one of your engineers on a real or representative problem, sharing a screen or sitting at the same machine. You're not watching them perform — you're working together. The interviewer can answer questions, offer hints, and engage as a collaborator.
+
+    ### Who it works well for
+
+    Pair programming works well for candidates who do their best thinking in conversation. It directly mirrors how much collaborative software development actually happens, and it lets you observe how someone communicates, handles uncertainty, and incorporates feedback — things a take-home project can't show.
+
+    It's also a good alternative for candidates who can't complete a take-home due to time constraints.
+
+    ### Tips for implementation
+
+    <Tip>
+    Frame it as collaboration from the start. Tell the candidate that you expect them to ask questions, think out loud, and treat the session like they would pairing with a colleague — not like a test they're taking alone.
+    </Tip>
+
+    - Choose a problem that's small enough to make meaningful progress in 45–90 minutes.
+    - Use a real or representative problem from your codebase, not a contrived puzzle.
+    - Rotate the interviewer role so candidates aren't always pairing with the same person.
+    - Avoid problems that require deep knowledge of your proprietary systems.
+
+    <Note>
+    The goal is to observe how a candidate thinks and collaborates, not to see whether they produce a working solution in the time available. An incomplete solution reached through good conversation is more informative than a finished one produced in silence.
+    </Note>
+  </Accordion>
+
+  <Accordion title="Technical discussion">
+    ### What it involves
+
+    A structured conversation about the candidate's past work: systems they've designed, technical decisions they've made, trade-offs they've navigated, and what they'd do differently with hindsight. No coding required.
+
+    ### Who it works well for
+
+    Technical discussions are particularly well-suited to senior candidates, architects, and engineering leads, where the most valuable signal comes from how someone reasons about complex problems — not from watching them write syntax. They also work well as a complement to other formats.
+
+    This format is also lower-stakes for candidates who find live coding stressful and communicate more fluently in conversation.
+
+    ### Tips for implementation
+
+    <Tip>
+    Ask candidates to bring a specific project or system they're proud of — or one they'd approach differently now. Grounding the discussion in real work produces richer conversations than hypotheticals.
+    </Tip>
+
+    - Prepare follow-up questions that dig into decisions: "Why did you choose X over Y?", "What did you learn from that trade-off?", "What would you change if you were starting over?"
+    - Focus on reasoning and process, not on whether you would have made the same choices.
+    - Avoid trick questions or questions with a single "correct" answer.
+  </Accordion>
+
+  <Accordion title="Code review">
+    ### What it involves
+
+    You give the candidate a piece of existing code — real or representative — and ask them to review it: identify issues, suggest improvements, explain their reasoning, and discuss what they would prioritize.
+
+    ### Who it works well for
+
+    Code review directly mirrors what engineers do every day. It tests the ability to read unfamiliar code, reason about correctness and maintainability, and communicate feedback clearly — all skills that matter more in most roles than the ability to produce code from scratch under pressure.
+
+    It works well for candidates at all experience levels, and it's especially useful for roles where reviewing and improving existing code is a primary responsibility.
+
+    ### Tips for implementation
+
+    <Tip>
+    Use code that genuinely has room for improvement — but avoid gotchas or hidden traps that would only be obvious to someone who knows your codebase well. The goal is to see how someone reads and reasons about code, not to catch them out.
+    </Tip>
+
+    - Ask the candidate to explain their thought process as they go through the code.
+    - Follow up on their comments: "Why is that a problem?" or "How would you fix it?"
+    - Consider providing the code in advance so the candidate can review it before the session, reducing time pressure.
+    - Evaluate the quality of their reasoning, not just whether they found every issue.
+  </Accordion>
+
+  <Accordion title="Trial day / paid project">
+    ### What it involves
+
+    The candidate works with your team for a day — or completes a short paid project over several days — on real or representative work. At the end, they present or discuss what they produced.
+
+    Some companies structure this as a formal paid contract; others invite the candidate in for a working session with the engineering team.
+
+    ### Who it works well for
+
+    Trial days produce the highest-fidelity signal of any format: you see how the candidate actually works in an environment close to the real job. They're also valuable for evaluating cultural fit and collaboration style in a way that a traditional interview cannot.
+
+    They work well for any role where daily output and collaboration patterns matter — which is most roles.
+
+    ### Tips for implementation
+
+    <Tip>
+    Always compensate candidates for trial days, regardless of outcome. Asking someone to work for free — even for a day — is exploitative and will deter strong candidates who have other options.
+    </Tip>
+
+    <Note>
+    Be thoughtful about what you ask candidates to produce. Work completed during a trial day should not be shipped to production or used in your product unless you compensate the candidate fairly for that specific contribution.
+    </Note>
+
+    - Set clear expectations in advance: what will the candidate work on, who will they work with, and what does a good outcome look like?
+    - Assign a point of contact who can answer questions and help the candidate get oriented.
+    - Keep the scope realistic — focus on one well-defined problem rather than asking the candidate to context-switch across many things.
+  </Accordion>
+</AccordionGroup>
+
+<CardGroup cols={2}>
+  <Card
+    title="Recommendations for better interviews"
+    icon="lightbulb"
+    href="/better-hiring/recommendations"
+  >
+    Practical guidance on designing questions, compensating candidates, and giving people options.
+  </Card>
+  <Card
+    title="Advice for candidates"
+    icon="user"
+    href="/better-hiring/for-candidates"
+  >
+    Tips for navigating take-homes, pair programming sessions, and evaluating a company's process before you apply.
+  </Card>
+</CardGroup>

@@ -1,0 +1,74 @@
+---
+title: "Browsing and filtering the list"
+description: "How to search, filter, and find companies using Airtable and other tools"
+---
+
+There are three main ways to browse the list, depending on whether you want to scroll through all entries, filter by specific criteria, or search for open jobs directly.
+
+## GitHub README
+
+The [GitHub README](https://github.com/poteto/hiring-without-whiteboards) is the canonical source of the list. It is the best option when you want to browse alphabetically or read through entries in bulk.
+
+The README is organized into alphabetical sections (0–9, A–C, D–F, G–I, J–L, M–O, P–R, S–Z). Each entry links directly to the company's jobs page, so you can go straight to applying.
+
+Use the README when you want to:
+
+- Scan through all entries at once
+- Check whether a specific company is on the list
+- Read the raw descriptions before deciding where to apply
+
+## Airtable
+
+The [Airtable](https://airtable.com/shr3eGPDm3wGjT2gA) is the best option for searching and filtering. It lets you sort and filter by location, keywords extracted from the interview descriptions, and other fields.
+
+<Steps>
+  <Step title="Open the Airtable">
+    Go to [airtable.com/shr3eGPDm3wGjT2gA](https://airtable.com/shr3eGPDm3wGjT2gA).
+  </Step>
+  <Step title="Use the search bar">
+    Type a company name, city, or keyword (such as "pair programming" or "take-home") into the search field.
+  </Step>
+  <Step title="Apply filters">
+    Use Airtable's filter and sort controls to narrow results by location, keywords, or other fields.
+  </Step>
+</Steps>
+
+<Note>
+  Additions to the README that are properly formatted are automatically pushed to Airtable. Keywords from the interview description are extracted and indexed, making them searchable. The Airtable is always in sync with the README. To see how the sync works or contribute to it, check the [companion API](https://github.com/poteto/hww-api).
+</Note>
+
+## No Whiteboards
+
+[No Whiteboards](https://www.nowhiteboard.org) is a job search site built on top of this list. It lets you search for open positions at companies that appear in the list.
+
+Use No Whiteboards when you want to:
+
+- Find active job postings rather than just company profiles
+- Search by role type, location, or tech stack
+- Go straight from discovering a company to finding a specific open role
+
+## Developer API
+
+If you are building a tool or integration, the [hww-api](https://github.com/poteto/hww-api) provides programmatic access to the list. It is the same backend that powers the Airtable sync.
+
+<Note>
+  The API is community-maintained. See the repository for documentation on available endpoints and usage.
+</Note>
+
+## Summary
+
+| Method | Best for |
+|---|---|
+| [GitHub README](https://github.com/poteto/hiring-without-whiteboards) | Browsing the full alphabetical list |
+| [Airtable](https://airtable.com/shr3eGPDm3wGjT2gA) | Searching and filtering by location, keywords, etc. |
+| [No Whiteboards](https://www.nowhiteboard.org) | Finding open job postings at listed companies |
+| [hww-api](https://github.com/poteto/hww-api) | Programmatic access for developers |
+
+<CardGroup cols={2}>
+  <Card title="Company list overview" icon="list" href="/companies/overview">
+    Learn what each entry contains and see a sample of companies.
+  </Card>
+  <Card title="Add a company" icon="plus" href="/contributing/how-to-contribute">
+    Submit a pull request to add a company to the list.
+  </Card>
+</CardGroup>

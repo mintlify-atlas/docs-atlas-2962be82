@@ -1,0 +1,54 @@
+---
+title: "Contribution format"
+description: "The exact format required for pull requests to the company list"
+---
+
+Every entry in the list must follow a specific format. PRs that do not match this format will not be merged.
+
+## Entry format
+
+Each entry is a single line with three parts separated by pipes (`|`):
+
+```text
+- [Company or team name within company](https://jobspage) | locations | description of interview process
+```
+
+### Location formatting
+
+Locations **must** be city names. They cannot be regions, countries alone, or vague terms like "Europe" or "Worldwide." Separate multiple locations with `/`, `;`, or `&`, and format each one as `City, State/Country`:
+
+```text
+San Francisco, CA; Tokyo, Japan; Moscow, Russia
+```
+
+### Good example
+
+```text
+- [MyCompany](https://example.com/jobs) | San Francisco, CA; Tokyo, Japan; Moscow, Russia | Take home project that resembles a problem MyCompany solves for, then discussion about the code in-person
+```
+
+<Warning>
+  Entries must be added in **alphabetical order** within the correct section of the list. Pull requests that insert entries out of order will not be merged until the ordering is corrected.
+</Warning>
+
+## Requirements for additions and updates
+
+Your pull request will be accepted if it meets all of the following:
+
+1. The pull request adheres to the repository's Code of Conduct.
+2. The company fits the [acceptance criteria](/contributing/criteria).
+3. You add the company in alphabetical order in the list.
+4. You submit the company with a website (linked in the entry).
+5. You submit the company with a location (city-level, formatted correctly).
+6. You submit the company with a brief description of the interview process.
+
+## Where to go next
+
+<CardGroup cols={2}>
+  <Card title="Acceptance criteria" icon="circle-check" href="/contributing/criteria">
+    Confirm the company qualifies before opening a PR.
+  </Card>
+  <Card title="How to contribute" icon="code-pull-request" href="/contributing/how-to-contribute">
+    Follow the full step-by-step contribution guide.
+  </Card>
+</CardGroup>

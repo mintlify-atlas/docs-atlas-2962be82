@@ -1,0 +1,44 @@
+---
+title: "How to contribute"
+description: "How to add, update, or remove companies from the list via GitHub pull requests"
+---
+
+Contributing to Hiring Without Whiteboards is done through GitHub pull requests. Before you open one, make sure the company you want to add meets the [acceptance criteria](/contributing/criteria) and that your entry follows the required [contribution format](/contributing/format).
+
+<Note>
+  All contributors are expected to follow the project's Code of Conduct. This applies to pull request descriptions, comments, and any other interactions in the repository.
+</Note>
+
+## How to open a pull request
+
+<Steps>
+  <Step title="Check that the company meets the criteria">
+    Review the [acceptance criteria](/contributing/criteria) before doing anything else. The company's interview process must not include CS trivia, brainteasers, riddles, or live-coding platforms like HackerRank or LeetCode at any stage.
+  </Step>
+  <Step title="Fork the repository on GitHub">
+    Go to [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) on GitHub and fork the repository to your own account. Make your changes on a branch in your fork.
+  </Step>
+  <Step title="Add the company in alphabetical order using the correct format">
+    Find the right alphabetical section in `README.md` and insert the new entry. Follow the exact format described on the [contribution format](/contributing/format) page — include the company name, jobs page URL, location(s), and a brief description of the interview process.
+  </Step>
+  <Step title="Ensure the entry passes lint">
+    The repository uses `remark-cli` to lint `README.md`. Run the linter locally before pushing to catch any formatting issues early. PRs that fail lint checks will not be merged.
+  </Step>
+  <Step title="Open a pull request">
+    Open a pull request from your fork against the main repository. Describe what you are adding or changing. For removals, explain clearly why the company no longer meets the criteria — see [removing a company](/contributing/removing-a-company) for details.
+  </Step>
+</Steps>
+
+## Where to go next
+
+<CardGroup cols={3}>
+  <Card title="Acceptance criteria" icon="circle-check" href="/contributing/criteria">
+    Understand what makes a company eligible or ineligible for the list.
+  </Card>
+  <Card title="Contribution format" icon="pencil" href="/contributing/format">
+    See the exact format required for each list entry.
+  </Card>
+  <Card title="Removing a company" icon="trash" href="/contributing/removing-a-company">
+    Learn how to remove a company whose process has changed.
+  </Card>
+</CardGroup>

@@ -1,0 +1,116 @@
+---
+title: "FAQ"
+description: "Frequently asked questions about Hiring Without Whiteboards"
+---
+
+<AccordionGroup>
+  <Accordion title="What does 'whiteboard interview' mean in this context?">
+    "Whiteboard" is used as a metaphor. It refers to a category of interview practices — not the physical object. The term represents CS trivia questions, brainteasers, riddles, and puzzle-style algorithmic challenges that are disconnected from the actual work of the role.
+
+    The list's criteria are straightforward:
+
+    - Discussing a real-world problem (with or without a whiteboard) is acceptable
+    - Solving CS trivia, technical puzzles, or brainteasers (with or without a whiteboard) is not
+
+    Engineers use whiteboards all the time for legitimate purposes — sketching system designs, talking through trade-offs, diagramming data flows. None of that is the problem.
+  </Accordion>
+
+  <Accordion title="Are whiteboard tools themselves bad?">
+    No. The whiteboard as a tool is neutral. What matters is what you do with it.
+
+    Using a whiteboard to walk through a real architectural decision, diagram a system you've built, or discuss how you'd approach a problem you'd actually encounter in the role is entirely appropriate. The issue arises when the whiteboard becomes a surface for CS trivia, memorized algorithms, or brain teasers unrelated to the job.
+
+    The same reasoning applies to coding platforms like HackerRank or LeetCode — see the next question.
+  </Accordion>
+
+  <Accordion title="Can companies on the list use HackerRank or LeetCode?">
+    No, not for trivia-style assessments. Companies on this list must not use live-coding sites like HackerRank or LeetCode as part of their interview process.
+
+    The reasoning is the same as for whiteboard trivia: these platforms are typically used to deliver CS puzzle questions that don't resemble the actual work. A company that asks candidates to solve graph traversal problems on HackerRank when the role involves building product features does not qualify for this list.
+
+    Note that one company in the list (drchrono) uses HackerRank explicitly for real product problems rather than CS trivia — this is a documented exception, not a general allowance.
+  </Accordion>
+
+  <Accordion title="Are there exceptions to the no-CS-trivia rule?">
+    Yes, one narrow exception exists: when CS knowledge is a genuine requirement of the role being hired for.
+
+    From the [acceptance criteria](/contributing/criteria):
+
+    > The only exception is where CS knowledge is a **requirement** of the role. For example, if you are being hired to write a package manager, you probably need to understand DAGs.
+
+    If the job genuinely requires implementing algorithms, working with graph structures, or applying specific CS theory — and the interview questions reflect that — they can still qualify. The key question is whether the CS knowledge being tested is actually needed to do the job well.
+  </Accordion>
+
+  <Accordion title="How do I search or filter the list by location, company size, or tech stack?">
+    The company list in this documentation is organized alphabetically. For advanced searching and filtering, use these external tools:
+
+    - **Airtable** — [airtable.com/shr3eGPDm3wGjT2gA](https://airtable.com/shr3eGPDm3wGjT2gA) — filter by location, keywords extracted from descriptions, and more
+    - **No Whiteboards** — [nowhiteboard.org](https://www.nowhiteboard.org) — a job search site built from this list
+    - **HWW API** — [github.com/poteto/hww-api](https://github.com/poteto/hww-api) — a programmatic API for the list data
+
+    Additions to the list that follow the [required format](/contributing/format) are automatically pushed to Airtable, including keywords extracted from each company's description.
+  </Accordion>
+
+  <Accordion title="A company on the list gave me a LeetCode-style interview — what do I do?">
+    Open a pull request to remove the company from the list. This project relies on the community to keep the list accurate.
+
+    When opening the removal PR, include:
+
+    - The company name
+    - A brief explanation of what happened (e.g., "They asked me to solve a graph problem on HackerRank")
+    - Why this doesn't meet the [criteria](/contributing/criteria)
+
+    The person who originally added the company will be given a chance to respond. If there's no valid explanation — for instance, CS knowledge is not a genuine requirement of the role — the PR will be merged.
+
+    See [removing a company](/contributing/removing-a-company) for the full process.
+  </Accordion>
+
+  <Accordion title="How do I add a company to the list?">
+    Open a pull request on GitHub. Each entry follows this format:
+
+    ```text
+    - [Company name](https://jobspage) | City, Country | Description of interview process
+    ```
+
+    Before submitting, make sure the company:
+
+    - Does not use CS trivia, brainteasers, or LeetCode/HackerRank-style assessments
+    - Has a publicly listed jobs page
+    - Is added in alphabetical order in the list
+
+    See [how to contribute](/contributing/how-to-contribute) and [contribution format](/contributing/format) for the full guidelines.
+  </Accordion>
+
+  <Accordion title="How do I remove a company from the list?">
+    Open a pull request with the company removed and an explanation of why it no longer qualifies. Common reasons include:
+
+    - The interview process changed and now includes CS trivia or LeetCode-style questions
+    - The company no longer exists or is no longer hiring
+
+    Follow the guidelines in [removing a company](/contributing/removing-a-company). The original contributor will be given a chance to respond before the PR is merged.
+  </Accordion>
+
+  <Accordion title="Is this list exhaustive?">
+    No. This is a community-maintained list, not a comprehensive directory. Many companies with excellent, practical interview processes are not on this list simply because no one has submitted them yet.
+
+    If you've had a good interview experience at a company that isn't listed, consider [adding them](/contributing/how-to-contribute). The more entries the list has, the more useful it becomes for job seekers.
+  </Accordion>
+
+  <Accordion title="What interview formats are considered acceptable?">
+    There's no single required format — the criteria focus on what to avoid rather than prescribing a specific approach. Formats that commonly appear on this list include:
+
+    - **Take-home projects** — time-boxed exercises completed in the candidate's own environment
+    - **Pair programming** — working alongside an engineer on a real or representative problem
+    - **Technical discussions** — conversations about past projects, architecture, and decision-making
+    - **Code review** — reviewing existing code and discussing trade-offs
+    - **Work samples** — reviewing or extending code the candidate has previously written
+
+    What these have in common is that they simulate real work. They give candidates a chance to demonstrate how they actually think and build — not how well they've memorized interview prep material.
+
+    See [interview types](/better-hiring/interview-types) for a more detailed breakdown.
+  </Accordion>
+</AccordionGroup>
+
+<Note>
+  Don't see your question here? Open an issue on [GitHub](https://github.com/poteto/hiring-without-whiteboards/issues) and we'll do our best to address it.
+</Note>

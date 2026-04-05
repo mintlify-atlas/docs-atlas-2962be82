@@ -1,0 +1,62 @@
+{
+  "projectType": "general",
+  "projectName": "Hiring Without Whiteboards",
+  "projectDescription": "A community-curated list of companies and teams that use practical, work-relevant interview techniques instead of CS trivia, brainteasers, or LeetCode-style whiteboard challenges.",
+  "theme": "almond",
+  "primaryColor": "#848c8e",
+  "lightColor": "#11161e",
+  "darkColor": "#cfd0d2",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "philosophy",
+          "faq"
+        ]
+      },
+      {
+        "group": "The List",
+        "pages": [
+          "companies/overview",
+          "companies/browsing-and-filtering"
+        ]
+      },
+      {
+        "group": "Contributing",
+        "pages": [
+          "contributing/how-to-contribute",
+          "contributing/criteria",
+          "contributing/format",
+          "contributing/removing-a-company"
+        ]
+      },
+      {
+        "group": "Better Hiring",
+        "pages": [
+          "better-hiring/recommendations",
+          "better-hiring/interview-types",
+          "better-hiring/for-candidates"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Curated list of 500+ companies with ethical, practical interview processes",
+    "Alphabetically organized with company location and interview process description",
+    "Airtable integration for searchable, filterable company data",
+    "Community-driven via GitHub pull requests with enforced format and criteria",
+    "Lint tooling to maintain consistent list formatting",
+    "Clear acceptance criteria distinguishing practical from trivia-based interviews",
+    "Recommendations guide for companies wanting to improve their hiring process"
+  ],
+  "publicApiSurface": [
+    "GitHub PR submission (add a company)",
+    "GitHub PR submission (remove a company)",
+    "Airtable database at airtable.com/shr3eGPDm3wGjT2gA",
+    "hww-api (companion API at github.com/poteto/hww-api)",
+    "nowhiteboard.org job search integration",
+    "README.md list format: [Company](url) | location | interview description"
+  ]
+}
